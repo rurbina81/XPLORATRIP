@@ -251,19 +251,23 @@ nav.scrolled{background:rgba(255,255,255,.97);backdrop-filter:blur(20px);-webkit
 .paso p{font-size:14px;color:var(--txt3);line-height:1.65;max-width:240px;margin:0 auto}
 
 /* ── MURO DE TESTIMONIOS (estilo dcard) ─────────────────── */
-.twall-grid{display:grid;grid-template-columns:1.1fr 1fr 1fr;grid-template-rows:260px 260px;gap:18px;margin-top:56px}
-.twall-video{grid-column:1;grid-row:1/3;position:relative;border-radius:var(--radius);overflow:hidden;background:#0f172a;box-shadow:var(--shadow);transition:var(--transition)}
+.twall-grid{display:grid;grid-template-columns:1fr 1fr 1.1fr;grid-template-rows:repeat(3,180px);gap:18px;margin-top:56px}
+.twall-video{grid-row:1/4;position:relative;border-radius:var(--radius);overflow:hidden;background:#0f172a;box-shadow:var(--shadow);transition:var(--transition)}
 .twall-video:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover)}
 .twall-video video{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover}
+.twall-video-wilmer{grid-column:1}
+.twall-video-georgina{grid-column:2}
 .twall-vbadge{position:absolute;top:14px;left:14px;z-index:2;display:inline-flex;align-items:center;gap:6px;background:rgba(11,29,58,.55);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);color:#fff;font-size:11px;font-weight:700;padding:5px 12px;border-radius:999px}
 .twall-vbadge .dot{width:6px;height:6px;border-radius:50%;background:#ef4444;animation:twpulse 1.8s ease-in-out infinite}
 @keyframes twpulse{0%,100%{opacity:1}50%{opacity:.3}}
 .twall-vcap{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:22px;background:linear-gradient(to top,rgba(11,29,58,.92) 0%,rgba(11,29,58,.55) 55%,transparent 100%);color:#fff;pointer-events:none}
 .twall-vname{font-size:16px;font-weight:800;letter-spacing:-.2px}
 .twall-vtrip{font-size:12.5px;color:rgba(255,255,255,.8);margin-top:2px}
-.twall-card{position:relative;border-radius:var(--radius);overflow:hidden;cursor:default;transition:opacity .25s ease,transform .25s ease,box-shadow .25s ease}
+.twall-card{grid-column:3;position:relative;border-radius:var(--radius);overflow:hidden;cursor:default;transition:opacity .25s ease,transform .25s ease,box-shadow .25s ease}
 .twall-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover)}
-.twall-card:nth-child(4){grid-column:2/4;grid-row:2}
+.twall-card:nth-child(3){grid-row:1}
+.twall-card:nth-child(4){grid-row:2}
+.twall-card:nth-child(5){grid-row:3}
 .twall-bg{position:absolute;inset:0;background-size:cover;background-position:center;transition:transform 6s ease}
 .twall-card:hover .twall-bg{transform:scale(1.08)}
 .twall-overlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(11,29,58,.9) 0%,rgba(11,29,58,.45) 55%,rgba(11,29,58,.1) 100%)}
@@ -273,7 +277,7 @@ nav.scrolled{background:rgba(255,255,255,.97);backdrop-filter:blur(20px);-webkit
 .twall-quote{font-size:13.5px;line-height:1.55;margin-bottom:14px}
 .twall-name{font-size:15px;font-weight:800;letter-spacing:-.2px}
 .twall-trip{font-size:12px;color:rgba(255,255,255,.75);margin-top:2px}
-@media(max-width:900px){.twall-grid{grid-template-columns:1fr;grid-template-rows:none}.twall-video{grid-column:1;grid-row:auto;aspect-ratio:9/12}.twall-card{aspect-ratio:5/4}.twall-card:nth-child(4){grid-column:1;grid-row:auto}}
+@media(max-width:900px){.twall-grid{grid-template-columns:1fr;grid-template-rows:none}.twall-video{grid-row:auto;aspect-ratio:9/12}.twall-video-wilmer,.twall-video-georgina{grid-column:1}.twall-card{grid-column:1;aspect-ratio:5/4}.twall-card:nth-child(3),.twall-card:nth-child(4),.twall-card:nth-child(5){grid-row:auto}}
 
 /* ── CTA FINAL ─────────────────────── */
 .cta-section{background:linear-gradient(135deg,var(--navy) 0%,var(--navy2) 100%);padding:100px 0;text-align:center;position:relative;overflow:hidden}

@@ -104,6 +104,11 @@
   [headers.values]
     Cache-Control = "public, max-age=2592000"
 
+[[headers]]
+  for = "/venezuela/*.mp4"
+  [headers.values]
+    Cache-Control = "public, max-age=2592000"
+
 # Airline logos — 30 days
 [[headers]]
   for = "/images/airlines/*"
