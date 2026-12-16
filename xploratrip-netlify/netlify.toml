@@ -2,10 +2,15 @@
   publish = "."
   functions = "netlify/functions"
 
-# Page from the previous site, still indexed by search engines
+# Pages from the previous site, still indexed by search engines
 [[redirects]]
   from = "/contacto"
   to = "/#contacto"
+  status = 301
+
+[[redirects]]
+  from = "/terminos-y-condiciones"
+  to = "/terminos/"
   status = 301
 
 # English 404 page for unmatched /en/* paths
