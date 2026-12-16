@@ -88,7 +88,7 @@ a,button{touch-action:manipulation}
 :focus-visible{outline:3px solid var(--gold2);outline-offset:2px}
 [id]{scroll-margin-top:90px}
 h1,h2,.sec-h,.section-title{text-wrap:balance}
-a[href*="wa.me"]:active,a[href*="wha.link"]:active,.nav-cta:active,.mob-cta:active{transform:scale(.97)}
+a[href*="wa.me/1"]:active,a[href*="wha.link"]:active,.nav-cta:active,.mob-cta:active{transform:scale(.97)}
 @media(hover:none){a:hover,button:hover,div:hover,article:hover{transform:none!important}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important;animation-iteration-count:1!important}html{scroll-behavior:auto!important}}
 
@@ -104,7 +104,6 @@ a[href*="wa.me"]:active,a[href*="wha.link"]:active,.nav-cta:active,.mob-cta:acti
 </head>
 <body>
 <a href="#main-content" style="position:absolute;left:-9999px;top:4px;z-index:99999;padding:8px 16px;background:var(--gold2);color:var(--navy);font-weight:700;border-radius:4px;text-decoration:none;font-size:14px" onfocus="this.style.left='4px'" onblur="this.style.left='-9999px'">Saltar al contenido</a>
-<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1100427815703509&ev=PageView&noscript=1" alt=""/></noscript>
 <div class="bg"></div>
 <div class="orb oa"></div>
 <div class="orb ob"></div>
@@ -164,7 +163,7 @@ a[href*="wa.me"]:active,a[href*="wha.link"]:active,.nav-cta:active,.mob-cta:acti
   document.addEventListener('DOMContentLoaded',function(){hxt(document.body);});
 })();
 function _xcapi(en,eid,cd){try{fetch('/.netlify/functions/capi',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({event_name:en,event_id:eid,event_source_url:location.href,custom_data:cd||{}}),keepalive:true});}catch(e){}}
-document.addEventListener('click',function(e){var a=e.target.closest('a[href*="wa.me"],a[href*="wha.link"]');if(a){var _leid='lead_'+Date.now()+'_'+Math.random().toString(36).slice(2,6);if(typeof fbq!=='undefined')fbq('track','Lead',{'content_name':'404_page'},{'eventID':_leid});_xcapi('Lead',_leid,{'content_name':'404_page'});if(typeof gtag!=='undefined')gtag('event','generate_lead',{'event_category':'whatsapp','event_label':'404_page'});}});
+document.addEventListener('click',function(e){var a=e.target.closest('a[href*="wa.me/1"],a[href*="wha.link"]');if(a){var _leid='lead_'+Date.now()+'_'+Math.random().toString(36).slice(2,6);if(typeof fbq!=='undefined')fbq('track','Lead',{'content_name':'404_page'},{'eventID':_leid});_xcapi('Lead',_leid,{'content_name':'404_page'});if(typeof gtag!=='undefined')gtag('event','generate_lead',{'event_category':'whatsapp','event_label':'404_page'});}});
 function loadTrackers(){if(window._xtLoaded)return;window._xtLoaded=true;var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-0G4DLPE9ZL';document.head.appendChild(s);window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments);};gtag('js',new Date());gtag('consent','update',{ad_storage:'granted',analytics_storage:'granted',ad_user_data:'granted',ad_personalization:'granted'});gtag('config','G-0G4DLPE9ZL');gtag('event','page_404',{'page_location':window.location.href,'page_title':'404 — '+window.location.pathname});!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','1100427815703509');var _pvid='pv_'+Date.now()+'_'+Math.random().toString(36).slice(2,6);fbq('track','PageView',{},{'eventID':_pvid});_xcapi('PageView',_pvid,{});}
 function dismissCookies(accept){accept=accept!==false;if(accept){localStorage.setItem('xt-cookies','1');loadTrackers();}else{localStorage.setItem('xt-cookies','0');}var b=document.getElementById('cookieBar');if(b){b.classList.add('hidden');b.setAttribute('aria-hidden','true');}}
 (function(){
