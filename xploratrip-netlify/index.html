@@ -903,7 +903,7 @@ document.querySelectorAll('.dcard').forEach(function(c){
       var label='dcard_'+dest.toLowerCase().replace(/[^a-z0-9]+/g,'_').replace(/^_|_$/g,'');
       if(typeof gtag!=='undefined')gtag('event','whatsapp_click',{'event_category':'engagement','event_label':label});
       var _dvmap={'Cancún':650,'Punta Cana':750,'Miami':399,'Europa':1200,'Cruceros Caribe':899,'Disney / Orlando':599};var _dval=_dvmap[dest]||350;var _vcid='vc_'+Date.now()+'_'+Math.random().toString(36).slice(2,6);if(typeof fbq!=='undefined')fbq('track','ViewContent',{'content_name':dest,'content_category':'viaje','value':_dval,'currency':'USD'},{'eventID':_vcid});_xcapi('ViewContent',_vcid,{'content_name':dest,'value':_dval,'currency':'USD'});
-      window.open(cta.href,'_blank','noopener,noreferrer');
+      cta.click();
     }
   });
   c.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();c.click();}});
