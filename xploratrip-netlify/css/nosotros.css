@@ -214,3 +214,5 @@ a[href*="wa.me"]:active,a[href*="wha.link"]:active,.nav-cta:active,.mob-cta:acti
 .mcta svg{width:20px;height:20px;flex-shrink:0}
 @media(max-width:600px){.mcta{display:flex}}
 @media(prefers-reduced-motion:reduce){.mcta{transition:none}}
+@media(max-width:600px){footer .ft-bottom{padding-bottom:72px}}
+footer .ft-legal{flex-wrap:wrap;gap:8px 20px}

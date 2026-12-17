@@ -43,7 +43,7 @@
 <meta name="twitter:title" content="Términos y Condiciones · XploraTrip">
 <meta name="twitter:description" content="Política de reservas, cancelaciones, reembolsos y responsabilidad de XploraTrip.">
 <meta name="twitter:image" content="https://www.xploratrip.com/og.jpg">
-<link rel="stylesheet" href="/css/terminos.css">
+<link rel="stylesheet" href="/css/terminos.css?v=2">
 <script>window.dataLayer=window.dataLayer||[];function gtag(){window.dataLayer.push(arguments);}gtag("consent","default",{ad_storage:"denied",analytics_storage:"denied",ad_user_data:"denied",ad_personalization:"denied"});</script>
 </head>
 <body>
@@ -164,7 +164,8 @@
   <a href="/privacidad/">Política de Privacidad</a> ·
   <a href="https://instagram.com/xploratrip" target="_blank" rel="noopener noreferrer">Instagram</a> ·
   <a href="https://www.facebook.com/xploratrip" target="_blank" rel="noopener noreferrer">Facebook</a> ·
-  <a href="https://www.tiktok.com/@xploratrip" target="_blank" rel="noopener noreferrer">TikTok</a>
+  <a href="https://www.tiktok.com/@xploratrip" target="_blank" rel="noopener noreferrer">TikTok</a> ·
+  <a href="#cookieBar" onclick="openCookies();return false;">Preferencias de cookies</a>
 </footer>
 
 <script>
@@ -204,10 +205,12 @@
   </div>
 </div>
 <script>
-function _xcapi(en,eid,cd){try{var _fp=(document.cookie.match(/(?:^|;\s*)_fbp=([^;]+)/)||[])[1]||'';var _fc=(document.cookie.match(/(?:^|;\s*)_fbc=([^;]+)/)||[])[1]||'';fetch('/.netlify/functions/capi',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({event_name:en,event_id:eid,event_source_url:location.href,custom_data:cd||{},fbp:_fp,fbc:_fc}),keepalive:true});}catch(e){}}
+function _xcapi(en,eid,cd){try{if(localStorage.getItem('xt-cookies')!=='1')return;var _fp=(document.cookie.match(/(?:^|;\s*)_fbp=([^;]+)/)||[])[1]||'';var _fc=(document.cookie.match(/(?:^|;\s*)_fbc=([^;]+)/)||[])[1]||'';fetch('/.netlify/functions/capi',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({event_name:en,event_id:eid,event_source_url:location.href,custom_data:cd||{},fbp:_fp,fbc:_fc}),keepalive:true});}catch(e){}}
 document.addEventListener('click',function(e){var a=e.target.closest('a[href*="wa.me/1"],a[href*="wha.link"]');if(a){var _leid='lead_'+Date.now()+'_'+Math.random().toString(36).slice(2,6);if(typeof fbq!=='undefined')fbq('track','Lead',{'content_name':'terminos'},{'eventID':_leid});_xcapi('Lead',_leid,{'content_name':'terminos'});if(typeof gtag!=='undefined')gtag('event','generate_lead',{'event_category':'whatsapp','event_label':'terminos'});}});
 function loadTrackers(){if(window._xtLoaded)return;window._xtLoaded=true;var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-0G4DLPE9ZL';document.head.appendChild(s);window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments);};gtag('js',new Date());gtag('consent','update',{ad_storage:'granted',analytics_storage:'granted',ad_user_data:'granted',ad_personalization:'granted'});gtag('config','G-0G4DLPE9ZL');!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','1100427815703509');var _pvid='pv_'+Date.now()+'_'+Math.random().toString(36).slice(2,6);fbq('track','PageView',{},{'eventID':_pvid});_xcapi('PageView',_pvid,{});}
-function dismissCookies(accept){accept=accept!==false;if(accept){localStorage.setItem('xt-cookies','1');loadTrackers();}else{localStorage.setItem('xt-cookies','0');}var b=document.getElementById('cookieBar');if(b){b.classList.add('hidden');b.setAttribute('aria-hidden','true');}var wa=document.querySelector('.wa-float');if(wa)wa.style.bottom='';}
+function clearTrackingCookies(){window['ga-disable-G-0G4DLPE9ZL']=true;document.cookie.split(';').forEach(function(c){var n=c.split('=')[0].trim();if(/^(_ga|_gid|_gat|_gcl|_fbp|_fbc)/.test(n)){['',';domain='+location.hostname,';domain=.'+location.hostname.replace(/^www\./,'')].forEach(function(d){document.cookie=n+'=;expires=Thu, 01 Jan 1970 00:00:00 GMT;path=/'+d;});}});}
+function openCookies(){var b=document.getElementById('cookieBar');if(!b)return;b.classList.remove('hidden');b.removeAttribute('aria-hidden');var wa=document.querySelector('.wa-float');if(wa)wa.style.bottom='100px';var k=b.querySelector('button');if(k)k.focus({preventScroll:true});}
+function dismissCookies(accept){accept=accept!==false;if(accept){localStorage.setItem('xt-cookies','1');loadTrackers();}else{localStorage.setItem('xt-cookies','0');clearTrackingCookies();if(window._xtLoaded){location.reload();return;}}var b=document.getElementById('cookieBar');if(b){b.classList.add('hidden');b.setAttribute('aria-hidden','true');}var wa=document.querySelector('.wa-float');if(wa)wa.style.bottom='';}
 document.addEventListener('DOMContentLoaded',function(){
   var b=document.getElementById('cookieBar');var wa=document.querySelector('.wa-float');
   var v=localStorage.getItem('xt-cookies');if(v==='1'){if(b){b.classList.add('hidden');b.setAttribute('aria-hidden','true');}if(wa)wa.style.bottom='';loadTrackers();}else if(v==='0'){if(b){b.classList.add('hidden');b.setAttribute('aria-hidden','true');}if(wa)wa.style.bottom='';}else{if(wa)wa.style.bottom='100px';}

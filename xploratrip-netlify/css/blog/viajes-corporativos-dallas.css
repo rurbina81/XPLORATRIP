@@ -159,3 +159,6 @@ a[href*="wa.me"]:active,a[href*="wha.link"]:active,.nav-cta:active,.mob-cta:acti
 .uc-card h3{margin:0 0 8px;font-size:15px}
 .uc-card p{font-size:13px;color:var(--txt3);line-height:1.6;margin:0}
 @media(max-width:700px){.uc-grid{grid-template-columns:1fr}}
+@media(max-width:600px){footer .ft-bottom{padding-bottom:72px}}
+footer .ft-legal{flex-wrap:wrap;gap:8px 20px}
+.art-body a.share-btn{color:#fff;text-decoration:none}

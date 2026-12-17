@@ -530,3 +530,5 @@ a[href*="wa.me"]:active,a[href*="wha.link"]:active,.nav-cta:active,.mob-cta:acti
 @media(hover:none){a:hover,button:hover,div:hover,article:hover{transform:none!important}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important;animation-iteration-count:1!important}html{scroll-behavior:auto!important}}
 .i-svg{display:inline-flex;vertical-align:-2px}
+@media(max-width:600px){footer .ft-bottom{padding-bottom:72px}}
+footer .ft-legal{flex-wrap:wrap;gap:8px 20px}

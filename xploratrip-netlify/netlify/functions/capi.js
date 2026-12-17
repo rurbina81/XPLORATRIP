@@ -1,5 +1,5 @@
 const PIXEL_ID = '1100427815703509';
-const API_URL = `https://graph.facebook.com/v21.0/${PIXEL_ID}/events`;
+const API_URL = `https://graph.facebook.com/v26.0/${PIXEL_ID}/events`;
 
 const ALLOWED_ORIGINS = new Set(['https://www.xploratrip.com', 'https://xploratrip.com']);
 const ALLOWED_EVENTS = new Set(['Lead', 'PageView', 'ViewContent', 'Contact', 'InitiateCheckout']);

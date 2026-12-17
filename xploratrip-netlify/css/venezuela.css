@@ -378,3 +378,5 @@ a[href*="wa.me"]:active,a[href*="wha.link"]:active,.nav-cta:active,.mob-cta:acti
 .trustbar-mark:hover{color:var(--navy);opacity:1}
 .trustbar-more{font-size:12.5px;color:var(--txt3);font-weight:600;white-space:nowrap}
 @media(max-width:700px){.trustbar-inner{flex-direction:column;gap:14px}.trustbar-marks{gap:22px}.trustbar-logo{height:14px}.trustbar-mark{font-size:14px}}
+@media(max-width:600px){footer .ft-bottom{padding-bottom:72px}}
+footer .ft-legal{flex-wrap:wrap;gap:8px 20px}
