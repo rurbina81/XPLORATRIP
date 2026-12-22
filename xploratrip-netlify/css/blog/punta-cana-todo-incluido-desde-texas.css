@@ -61,7 +61,7 @@ img{max-width:100%;height:auto}
 .price-table tr:nth-child(even) td{background:var(--bg)}
 .art-sidebar{position:sticky;top:100px;height:fit-content;display:flex;flex-direction:column;gap:20px}
 .sidebar-card{background:var(--bg);border:1px solid var(--line);border-radius:18px;padding:24px}
-.sidebar-card h4{font-size:16px;font-weight:700;color:var(--navy);margin-bottom:10px}
+.sidebar-card h3,.sidebar-card h4{font-size:16px;font-weight:700;color:var(--navy);margin-bottom:10px}
 .sidebar-card p{font-size:14px;color:var(--txt3);line-height:1.6;margin-bottom:16px}
 .btn-wa-full{display:flex;align-items:center;justify-content:center;gap:8px;background:#167e3d;color:#fff;font-weight:700;font-size:14px;padding:13px 20px;border-radius:999px;transition:var(--transition);text-decoration:none}
 .btn-wa-full:hover{background:#1fba58;transform:translateY(-1px);box-shadow:0 6px 20px rgba(37,211,102,.35)}
